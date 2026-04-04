@@ -1,69 +1,69 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Calendar, MapPin, Briefcase, Code, Database, Cloud } from 'lucide-react'
+import { Calendar, MapPin, Briefcase, Code, Database, Cloud, Zap } from 'lucide-react'
 
 const Experience = () => {
   const experiences = [
     {
-      company: 'Time Equipment Pvt Ltd',
-      location: 'Faridabad',
-      role: 'Full-Stack Developer & Automation Specialist',
-      period: '2021 – Present',
-      industry: 'Equipment Manufacturing & Service',
+      company: 'Parnami Sales Corporation',
+      location: 'India',
+      role: 'Project: ERP & Sales Management System',
+      period: '2023 – 2024',
+      industry: 'Retail/Sales',
       icon: Code,
       achievements: [
-        'Developed comprehensive equipment management system with real-time tracking',
-        'Built predictive maintenance algorithms reducing downtime by 40%',
-        'Created customer support portal with automated ticket management',
-        'Implemented data analytics dashboard for equipment performance monitoring'
+        'Delivered comprehensive ERP system for sales order management and inventory tracking',
+        'Integrated billing, invoicing, and payment processing with automated reporting',
+        'Built real-time sales dashboard with performance analytics and KPI tracking',
+        'Automated supply chain and vendor management workflows reducing manual work by 60%'
       ],
-      technologies: ['Next.js', 'React', 'Node.js', 'MongoDB', 'Google Apps Script']
+      technologies: ['Next.js', 'Google Apps Script', 'MongoDB', 'Zapier', 'Power BI']
     },
     {
-      company: 'Flourtech India',
-      location: 'Remote',
-      role: 'Lead Developer - SyncWaba Platform',
+      company: 'Paras Offset Pvt Ltd',
+      location: 'Faridabad',
+      role: 'Project: Production & Quality Management System',
       period: '2022 – 2023',
-      industry: 'Technology Solutions',
-      icon: Cloud,
-      achievements: [
-        'Led development of SyncWaba WhatsApp Business API platform',
-        'Architected scalable microservices handling 10K+ daily messages',
-        'Implemented real-time analytics and reporting dashboard',
-        'Built multi-tenant architecture supporting multiple businesses'
-      ],
-      technologies: ['Next.js', 'Node.js', 'MongoDB', 'Redis', 'WhatsApp Business API']
-    },
-    {
-      company: 'Creative Electronix',
-      location: 'NIT Faridabad',
-      role: 'Software Development Lead',
-      period: '2020 – 2021',
-      industry: 'Electronics Manufacturing',
+      industry: 'Printing & Offset',
       icon: Database,
       achievements: [
-        'Developed custom SaaS CRM platform for client management',
-        'Built production monitoring system with real-time analytics',
-        'Created quality control dashboard reducing defects by 25%',
-        'Automated inventory management and supply chain tracking'
+        'Delivered production monitoring and scheduling system with real-time tracking',
+        'Built quality control dashboard reducing defects by 35%',
+        'Automated inventory and raw material management with stock alerts',
+        'Created MIS reports for production performance and cost analysis'
       ],
-      technologies: ['React', 'Python', 'PostgreSQL', 'Django', 'REST APIs']
+      technologies: ['React', 'Node.js', 'PostgreSQL', 'Google Sheets', 'Zapier']
     },
     {
-      company: 'Multiple Clients (Freelance)',
-      location: 'Remote',
-      role: 'Full-Stack Developer Consultant',
-      period: '2019 – Present',
-      industry: 'Various Industries',
-      icon: Briefcase,
+      company: 'ABha Group',
+      location: 'India',
+      role: 'Project: Business Process Automation',
+      period: '2023 – Present',
+      industry: 'Trading/Distribution',
+      icon: Zap,
       achievements: [
-        'Delivered ERP solutions for Parnami Sales Corporation',
-        'Built e-commerce platforms for Paras Offset Pvt',
-        'Developed project management tools for AEC',
-        'Created supply chain systems for Mahaveer Pvt Ltd'
+        'Delivered automated order management system with WhatsApp integration',
+        'Built customer portal with real-time order tracking and status updates',
+        'Automated invoice generation, payment tracking, and reconciliation',
+        'Integrated n8n workflows connecting multiple business systems and reducing manual tasks by 70%'
       ],
-      technologies: ['Next.js', 'TypeScript', 'Firebase', 'Stripe', 'Google Cloud']
+      technologies: ['n8n', 'Zapier', 'Google Workspace', 'WhatsApp API', 'Power BI']
+    },
+    {
+      company: 'Time Equipment Pvt Ltd',
+      location: 'Faridabad',
+      role: 'Project: Equipment Management & Service System',
+      period: '2021 – Present',
+      industry: 'Equipment Manufacturing',
+      icon: Cloud,
+      achievements: [
+        'Delivered comprehensive equipment lifecycle management system with real-time tracking',
+        'Built preventive maintenance scheduling reducing unplanned downtime by 40%',
+        'Created customer support portal with automated ticket and service request management',
+        'Implemented performance analytics dashboard for equipment utilization and reliability metrics'
+      ],
+      technologies: ['Next.js', 'React', 'MongoDB', 'Google Apps Script', 'Node.js']
     }
   ]
 
@@ -81,11 +81,11 @@ const Experience = () => {
           className="text-center mb-12 md:mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-            Professional Experience
+            Projects Delivered
           </h2>
           <div className="w-24 h-1.5 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6 rounded-full"></div>
           <p className="text-gray-600 max-w-2xl mx-auto text-lg">
-            Leading development teams and delivering enterprise solutions across diverse industries
+            Enterprise automation and business systems solutions delivered across diverse industries
           </p>
         </motion.div>
 
@@ -138,7 +138,7 @@ const Experience = () => {
               <div className="mb-6">
                 <h4 className="text-lg font-semibold text-gray-800 mb-3 flex items-center">
                   <span className="w-3 h-3 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full mr-2"></span>
-                  Key Achievements:
+                  Project Deliverables:
                 </h4>
                 <ul className="space-y-3">
                   {exp.achievements.map((achievement, idx) => (

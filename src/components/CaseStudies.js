@@ -52,7 +52,7 @@ const CaseStudies = () => {
   ]
 
   return (
-    <section id="case-studies" className="section-padding bg-gradient-to-b from-white to-gray-50">
+    <section id="case-studies" className="section-padding bg-gradient-to-b from-slate-950 to-slate-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
@@ -61,11 +61,11 @@ const CaseStudies = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent">
+          <h2 className="text-3xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-emerald-300 to-sky-300 bg-clip-text text-transparent">
             Real Business Transformations
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-green-600 to-blue-600 mx-auto mb-6 rounded-full"></div>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <div className="w-24 h-1.5 bg-gradient-to-r from-emerald-300 to-sky-300 mx-auto mb-6 rounded-full"></div>
+          <p className="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto">
             See how we have helped businesses like yours move from manual chaos to automated efficiency
           </p>
         </motion.div>
@@ -79,41 +79,41 @@ const CaseStudies = () => {
               whileHover={{ y: -5 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="bg-white rounded-xl shadow-lg hover:shadow-xl p-6 border border-gray-100 transition-all"
+              className="glass-panel rounded-xl p-5 sm:p-6 border border-emerald-200/20 transition-all"
             >
               <div className="flex items-center space-x-4 mb-6">
-                <div className="bg-gradient-to-r from-green-600 to-blue-600 w-12 h-12 rounded-lg flex items-center justify-center">
+                <div className="bg-gradient-to-r from-emerald-400 to-sky-500 w-12 h-12 rounded-lg flex items-center justify-center">
                   <study.icon size={24} className="text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-800">{study.company}</h3>
+                <h3 className="text-lg sm:text-xl font-bold text-white">{study.company}</h3>
               </div>
 
               <div className="space-y-4">
-                <div className="bg-red-50 rounded-lg p-4 border border-red-200">
-                  <h4 className="font-semibold text-red-800 mb-2 flex items-center">
-                    <span className="w-2 h-2 bg-red-600 rounded-full mr-2"></span>
+                <div className="bg-rose-400/10 rounded-lg p-4 border border-rose-200/20">
+                  <h4 className="font-semibold text-rose-200 mb-2 flex items-center">
+                    <span className="w-2 h-2 bg-rose-300 rounded-full mr-2"></span>
                     The Problem
                   </h4>
-                  <p className="text-red-700 text-sm">{study.problem}</p>
+                  <p className="text-rose-100 text-sm">{study.problem}</p>
                 </div>
 
-                <div className="bg-green-50 rounded-lg p-4 border border-green-200">
-                  <h4 className="font-semibold text-green-800 mb-2 flex items-center">
-                    <span className="w-2 h-2 bg-green-600 rounded-full mr-2"></span>
+                <div className="bg-emerald-300/10 rounded-lg p-4 border border-emerald-200/20">
+                  <h4 className="font-semibold text-emerald-200 mb-2 flex items-center">
+                    <span className="w-2 h-2 bg-emerald-300 rounded-full mr-2"></span>
                     Our Solution
                   </h4>
-                  <p className="text-green-700 text-sm">{study.solution}</p>
+                  <p className="text-emerald-100 text-sm">{study.solution}</p>
                 </div>
 
-                <div className="bg-blue-50 rounded-lg p-4 border border-blue-200">
-                  <h4 className="font-semibold text-blue-800 mb-3 flex items-center">
-                    <span className="w-2 h-2 bg-blue-600 rounded-full mr-2"></span>
+                <div className="bg-sky-300/10 rounded-lg p-4 border border-sky-200/20">
+                  <h4 className="font-semibold text-sky-200 mb-3 flex items-center">
+                    <span className="w-2 h-2 bg-sky-300 rounded-full mr-2"></span>
                     Business Results
                   </h4>
                   <ul className="space-y-2">
                     {study.results.map((result, idx) => (
-                      <li key={idx} className="flex items-center text-blue-700 text-sm">
-                        <ArrowRight size={16} className="text-blue-600 mr-2" />
+                      <li key={idx} className="flex items-center text-sky-100 text-sm">
+                        <ArrowRight size={16} className="text-sky-300 mr-2" />
                         {result}
                       </li>
                     ))}
@@ -131,14 +131,14 @@ const CaseStudies = () => {
           viewport={{ once: true }}
           className="text-center mt-12"
         >
-          <div className="bg-gradient-to-r from-green-600 to-blue-600 rounded-2xl p-8 text-white">
+          <div className="bg-gradient-to-r from-emerald-400 to-sky-500 rounded-2xl p-6 sm:p-8 text-slate-950">
             <h3 className="text-2xl font-bold mb-4">Ready to Transform Your Business?</h3>
-            <p className="text-green-100 mb-6 max-w-2xl mx-auto">
+            <p className="text-slate-900/80 mb-6 max-w-2xl mx-auto">
               Lets discuss how we can automate your manual processes and boost your efficiency
             </p>
             <a
               href="#contact"
-              className="inline-flex items-center px-8 py-3 bg-white text-green-600 rounded-full font-semibold hover:bg-gray-100 transition-all"
+              className="inline-flex items-center px-8 py-3 bg-slate-950 text-emerald-200 rounded-full font-semibold hover:bg-slate-900 transition-all"
             >
               Start Your Automation Journey
             </a>

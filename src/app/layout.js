@@ -1,7 +1,17 @@
-import { Inter } from 'next/font/google'
+import { Sora, Manrope } from 'next/font/google'
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'] })
+const sora = Sora({
+  subsets: ['latin'],
+  variable: '--font-sora',
+  weight: ['500', '600', '700', '800']
+})
+
+const manrope = Manrope({
+  subsets: ['latin'],
+  variable: '--font-manrope',
+  weight: ['400', '500', '600', '700']
+})
 
 export const metadata = {
   title: 'Amresh Kumar - Web Developer & Data Analyst',
@@ -11,8 +21,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body className={inter.className}>
+    <html lang="en" className={`scroll-smooth ${sora.variable} ${manrope.variable}`}>
+      <body className="min-h-screen">
         <div className="main-container">
           {children}
         </div>

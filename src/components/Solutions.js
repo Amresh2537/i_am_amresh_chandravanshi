@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Target, Clock, Users, TrendingUp, Zap, BarChart3, MessageCircle, Database } from 'lucide-react'
+import { Target, Clock, Users, TrendingUp, Zap, BarChart3, Database } from 'lucide-react'
 
 const Solutions = () => {
   const problems = [
@@ -63,9 +63,9 @@ const Solutions = () => {
   ]
 
   return (
-    <section id="solutions" className="section-padding bg-gradient-to-br from-gray-50 to-white relative overflow-hidden">
-      <div className="absolute -top-20 -right-20 w-64 h-64 bg-green-100 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
-      <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
+    <section id="solutions" className="section-padding bg-gradient-to-b from-slate-900 to-slate-950 relative overflow-hidden">
+      <div className="absolute -top-20 -right-20 w-64 h-64 bg-emerald-400/20 rounded-full blur-3xl breathe"></div>
+      <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-sky-400/20 rounded-full blur-3xl breathe" style={{ animationDelay: '1.2s' }}></div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
@@ -76,17 +76,17 @@ const Solutions = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent">
+          <h2 className="text-3xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-emerald-300 to-sky-300 bg-clip-text text-transparent">
             From Manual Chaos to Automated Efficiency
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-green-600 to-blue-600 mx-auto mb-6 rounded-full"></div>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <div className="w-24 h-1.5 bg-gradient-to-r from-emerald-300 to-sky-300 mx-auto mb-6 rounded-full"></div>
+          <p className="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto">
             I solve the exact problems that drain your time, money, and team morale
           </p>
         </motion.div>
 
         {/* Problems & Solutions */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 mb-16">
           {problems.map((item, index) => (
             <motion.div
               key={index}
@@ -95,26 +95,26 @@ const Solutions = () => {
               whileHover={{ y: -5 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="bg-white rounded-xl shadow-lg hover:shadow-xl p-6 border border-gray-100 transition-all"
+              className="glass-panel rounded-xl p-5 sm:p-6 border border-emerald-200/20 transition-all"
             >
               <div className="flex items-start space-x-4 mb-4">
-                <div className="bg-red-100 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <item.icon size={24} className="text-red-600" />
+                <div className="bg-rose-400/15 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 border border-rose-200/20">
+                  <item.icon size={24} className="text-rose-300" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-gray-800 mb-2">{item.problem}</h3>
-                  <p className="text-gray-600 text-sm">{item.description}</p>
+                  <h3 className="text-lg font-bold text-white mb-2">{item.problem}</h3>
+                  <p className="text-slate-300 text-sm">{item.description}</p>
                 </div>
               </div>
               
-              <div className="bg-green-50 rounded-lg p-4 border border-green-200">
+              <div className="bg-emerald-300/10 rounded-lg p-4 border border-emerald-200/20">
                 <div className="flex items-center space-x-2 mb-2">
-                  <Zap size={16} className="text-green-600" />
-                  <span className="text-sm font-semibold text-green-800">Our Solution</span>
+                  <Zap size={16} className="text-emerald-300" />
+                  <span className="text-sm font-semibold text-emerald-200">Our Solution</span>
                 </div>
-                <p className="text-gray-700 text-sm mb-3">{item.solution}</p>
-                <div className="bg-white rounded px-3 py-2 border border-green-300">
-                  <span className="text-green-700 font-semibold text-sm">✓ {item.result}</span>
+                <p className="text-slate-200 text-sm mb-3">{item.solution}</p>
+                <div className="bg-slate-950/40 rounded px-3 py-2 border border-emerald-200/20">
+                  <span className="text-emerald-200 font-semibold text-sm">✓ {item.result}</span>
                 </div>
               </div>
             </motion.div>
@@ -128,7 +128,7 @@ const Solutions = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h3 className="text-3xl font-bold text-center text-gray-800 mb-12">How We Transform Your Business</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold text-center text-white mb-12">How We Transform Your Business</h3>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {process.map((step, index) => (
@@ -139,16 +139,16 @@ const Solutions = () => {
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-gradient-to-br from-white to-green-50 rounded-xl p-6 text-center border border-green-100 hover:border-green-300 transition-all"
+                className="glass-panel rounded-xl p-6 text-center border border-emerald-200/20 transition-all"
               >
-                <div className="bg-gradient-to-r from-green-600 to-blue-600 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-xl">
+                <div className="bg-gradient-to-r from-emerald-400 to-sky-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-slate-950 font-bold text-xl">
                   {step.step}
                 </div>
-                <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mx-auto mb-4">
-                  <step.icon size={24} className="text-green-600" />
+                <div className="w-12 h-12 bg-emerald-300/10 rounded-lg flex items-center justify-center mx-auto mb-4 border border-emerald-200/20">
+                  <step.icon size={24} className="text-emerald-300" />
                 </div>
-                <h4 className="text-lg font-bold text-gray-800 mb-3">{step.title}</h4>
-                <p className="text-gray-600 text-sm">{step.description}</p>
+                <h4 className="text-lg font-bold text-white mb-3">{step.title}</h4>
+                <p className="text-slate-300 text-sm">{step.description}</p>
               </motion.div>
             ))}
           </div>

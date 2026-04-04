@@ -6,47 +6,47 @@ import { ExternalLink, Github, MessageCircle, Database, Cloud, Settings, Users }
 const Projects = () => {
   const featuredProjects = [
     {
-      title: 'SyncWaba - WhatsApp Business API Platform',
-      description: 'Complete WhatsApp Business API solution for customer communication, automated messaging, and lead management with real-time analytics.',
+      title: 'Billing Software for Inventory, Invoice, and POC Billing',
+      description: 'End-to-end billing and stock control system to manage inventory movement, invoice generation, and point-of-contact billing operations in real time.',
       icon: MessageCircle,
-      technologies: ['Next.js', 'Node.js', 'WhatsApp Business API', 'MongoDB', 'Redis'],
+      technologies: ['Next.js', 'Node.js', 'MongoDB', 'REST API', 'Tailwind CSS'],
       features: [
-        'Bulk messaging & automated responses',
-        'CRM integration & lead management',
-        'Real-time analytics dashboard',
-        'Multi-user team collaboration'
+        'Live inventory availability with stock audit logs',
+        'Invoice + POC bill generation workflow',
+        'Role-based access for billing and warehouse teams',
+        'Automated alerts for low stock and overdue payments'
       ],
-      company: 'Flourtech India',
-      link: 'http://syncwaba.com/',
-      github: '#'
-    },
-    {
-      title: 'Enterprise ERP Platform',
-      description: 'Comprehensive ERP system for manufacturing and service companies with inventory, accounting, HR, and production modules.',
-      icon: Database,
-      technologies: ['React', 'Node.js', 'PostgreSQL', 'Redis', 'Docker'],
-      features: [
-        'Inventory & supply chain management',
-        'Financial accounting & reporting',
-        'Production planning & tracking',
-        'Multi-company support'
-      ],
-      company: 'Multiple Clients',
+      company: 'Operations Transformation Project',
       link: '#',
       github: '#'
     },
     {
-      title: 'Customer SaaS Application',
-      description: 'Cloud-based SaaS platform for customer relationship management with automated workflows and custom reporting.',
-      icon: Cloud,
-      technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Firebase', 'Stripe'],
+      title: 'HRMS Application Suite',
+      description: 'Human resource management platform for attendance, leave, shift schedules, and task tracking with centralized reporting.',
+      icon: Database,
+      technologies: ['React', 'Node.js', 'SQL', 'AppScript', 'Dashboarding'],
       features: [
-        'Customizable dashboard & reports',
-        'Automated email & notification system',
-        'Payment integration & billing',
-        'Role-based access control'
+        'Attendance and shift lifecycle automation',
+        'Task assignment with status visibility',
+        'Approval workflows for leave and requests',
+        'HR MIS reports for management reviews'
       ],
-      company: 'Creative Electronix',
+      company: 'Internal Operations Project',
+      link: '#',
+      github: '#'
+    },
+    {
+      title: 'Lead Follow-Up Management Sheet + Automation',
+      description: 'Sales lead pipeline and follow-up tracker integrated with notifications to reduce missed opportunities and improve conversion consistency.',
+      icon: Cloud,
+      technologies: ['Google Sheets', 'Google AppScript', 'n8n', 'Zapier', 'WhatsApp API'],
+      features: [
+        'Automated follow-up reminders and escalation',
+        'Lead stage tracking with owner accountability',
+        'WhatsApp and email update workflows',
+        'Weekly conversion and activity dashboards'
+      ],
+      company: 'Sales Automation Project',
       link: '#',
       github: '#'
     },

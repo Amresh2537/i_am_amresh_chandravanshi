@@ -45,7 +45,7 @@ const Footer = () => {
   ]
 
   return (
-    <footer className="bg-gradient-to-b from-gray-900 to-gray-800 text-white relative overflow-hidden">
+    <footer className="bg-gradient-to-b from-slate-950 to-slate-900 text-white relative overflow-hidden">
       {/* Floating gradient circles */}
       <div className="absolute -top-20 -left-20 w-64 h-64 bg-blue-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
       <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-purple-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
@@ -58,7 +58,7 @@ const Footer = () => {
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.9 }}
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 bg-gradient-to-r from-blue-600 to-purple-600 text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all z-50"
+          className="fixed bottom-6 right-4 sm:right-6 sm:bottom-6 bg-gradient-to-r from-emerald-400 to-sky-500 text-slate-950 p-3 rounded-full shadow-lg hover:shadow-xl transition-all z-50"
           aria-label="Scroll to top"
         >
           <ArrowUp size={20} />
@@ -75,7 +75,7 @@ const Footer = () => {
             viewport={{ once: true }}
             className="lg:col-span-2"
           >
-            <h3 className="text-2xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+            <h3 className="text-2xl font-bold mb-4 bg-gradient-to-r from-emerald-300 to-sky-300 bg-clip-text text-transparent">
               Amresh Kumar
             </h3>
             <p className="text-gray-300 mb-6 leading-relaxed">
@@ -83,20 +83,30 @@ const Footer = () => {
               I help businesses transform manual processes into efficient digital workflows, saving time and 
               improving productivity.
             </p>
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-wrap gap-3">
               {contactInfo.map((item, index) => (
-                <motion.a
-                  key={index}
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  href={item.href}
-                  target={item.href?.startsWith('http') ? '_blank' : undefined}
-                  rel={item.href?.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  className="flex items-center gap-2 bg-gray-800/50 hover:bg-gray-800 px-4 py-2 rounded-lg transition-all backdrop-blur-sm border border-gray-700 hover:border-blue-400"
-                >
-                  <item.icon size={18} className="text-blue-400" />
-                  <span className="text-sm text-gray-300 hover:text-white">{item.text}</span>
-                </motion.a>
+                item.href ? (
+                  <motion.a
+                    key={index}
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                    href={item.href}
+                    target={item.href.startsWith('http') ? '_blank' : undefined}
+                    rel={item.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                    className="flex items-center gap-2 bg-gray-800/50 hover:bg-gray-800 px-4 py-2 rounded-lg transition-all backdrop-blur-sm border border-gray-700 hover:border-emerald-300/70"
+                  >
+                    <item.icon size={18} className="text-emerald-300" />
+                    <span className="text-sm text-gray-300 hover:text-white break-all">{item.text}</span>
+                  </motion.a>
+                ) : (
+                  <div
+                    key={index}
+                    className="flex items-center gap-2 bg-gray-800/50 px-4 py-2 rounded-lg border border-gray-700"
+                  >
+                    <item.icon size={18} className="text-emerald-300" />
+                    <span className="text-sm text-gray-300">{item.text}</span>
+                  </div>
+                )
               ))}
             </div>
           </motion.div>
@@ -118,9 +128,9 @@ const Footer = () => {
                 >
                   <a
                     href={link.href}
-                    className="flex items-center text-gray-300 hover:text-blue-400 transition-colors duration-200 group"
+                    className="flex items-center text-gray-300 hover:text-emerald-300 transition-colors duration-200 group"
                   >
-                    <span className="w-2 h-2 bg-blue-400 rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                    <span className="w-2 h-2 bg-emerald-300 rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity"></span>
                     {link.name}
                   </a>
                 </motion.li>

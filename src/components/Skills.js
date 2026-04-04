@@ -1,74 +1,74 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Code, Database, Cloud, MessageCircle, Settings, Smartphone } from 'lucide-react'
+import { Workflow, Layers, BarChart3, Code, Database, Shield } from 'lucide-react'
 
 const Skills = () => {
   const skillCategories = [
     {
-      icon: Code,
-      title: 'Frontend Development',
+      icon: Workflow,
+      title: 'Process Automation',
       skills: [
-        { name: 'Next.js', level: 90 },
-        { name: 'React', level: 85 },
-        { name: 'TypeScript', level: 80 },
-        { name: 'Tailwind CSS', level: 85 },
-        { name: 'HTML/CSS', level: 90 }
+        { name: 'Business Process Design', level: 94 },
+        { name: 'Workflow Optimization', level: 92 },
+        { name: 'n8n', level: 90 },
+        { name: 'Zapier', level: 86 },
+        { name: 'WhatsApp API Integration', level: 88 }
+      ]
+    },
+    {
+      icon: Layers,
+      title: 'Business Systems Analysis',
+      skills: [
+        { name: 'Requirements Gathering', level: 93 },
+        { name: 'Solution Architecture', level: 90 },
+        { name: 'MIS & Dashboard Design', level: 92 },
+        { name: 'User Access Management', level: 88 },
+        { name: 'Security Filters', level: 86 }
+      ]
+    },
+    {
+      icon: BarChart3,
+      title: 'Platforms & Reporting Tools',
+      skills: [
+        { name: 'AppSheet', level: 94 },
+        { name: 'Google Workspace + AppScript', level: 95 },
+        { name: 'Advanced Excel', level: 92 },
+        { name: 'Power BI', level: 85 },
+        { name: 'Looker Studio', level: 87 }
+      ]
+    },
+    {
+      icon: Code,
+      title: 'Web Development',
+      skills: [
+        { name: 'Next.js', level: 88 },
+        { name: 'React.js', level: 86 },
+        { name: 'Node.js', level: 84 },
+        { name: 'JavaScript', level: 90 },
+        { name: 'Tailwind CSS', level: 87 }
       ]
     },
     {
       icon: Database,
-      title: 'Backend & Database',
+      title: 'Database & Backend',
       skills: [
-        { name: 'Node.js', level: 85 },
-        { name: 'MongoDB', level: 80 },
-        { name: 'PostgreSQL', level: 75 },
+        { name: 'MongoDB', level: 85 },
+        { name: 'SQL', level: 82 },
         { name: 'REST APIs', level: 90 },
-        { name: 'Firebase', level: 85 }
+        { name: 'Cloud Architecture', level: 84 },
+        { name: 'Integration Architecture', level: 88 }
       ]
     },
     {
-      icon: Cloud,
-      title: 'Cloud & DevOps',
+      icon: Shield,
+      title: 'Data Management',
       skills: [
-        { name: 'Google Cloud', level: 80 },
-        { name: 'Docker', level: 75 },
-        { name: 'CI/CD', level: 70 },
-        { name: 'Microservices', level: 75 },
-        { name: 'Serverless', level: 80 }
-      ]
-    },
-    {
-      icon: MessageCircle,
-      title: 'API Integration',
-      skills: [
-        { name: 'WhatsApp Business API', level: 90 },
-        { name: 'Google Workspace API', level: 85 },
-        { name: 'Payment Gateways', level: 80 },
-        { name: 'OAuth', level: 85 },
-        { name: 'Webhooks', level: 90 }
-      ]
-    },
-    {
-      icon: Settings,
-      title: 'Automation Tools',
-      skills: [
-        { name: 'Google Apps Script', level: 95 },
-        { name: 'Zapier', level: 80 },
-        { name: 'Make.com', level: 75 },
-        { name: 'Custom Bots', level: 85 },
-        { name: 'Workflow Automation', level: 90 }
-      ]
-    },
-    {
-      icon: Smartphone,
-      title: 'Mobile & PWA',
-      skills: [
-        { name: 'PWA Development', level: 80 },
-        { name: 'Responsive Design', level: 90 },
-        { name: 'Mobile Optimization', level: 85 },
-        { name: 'Cross-platform', level: 80 },
-        { name: 'Performance', level: 85 }
+        { name: 'Real-time Inventory Tracking', level: 91 },
+        { name: 'Sales Order Automation', level: 90 },
+        { name: 'MIS Reporting', level: 92 },
+        { name: 'RTO Management', level: 84 },
+        { name: 'Dashboard Creation', level: 90 }
       ]
     }
   ]

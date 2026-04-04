@@ -57,7 +57,7 @@ export default function Home() {
     // Change message at 50% progress
     const messageTimer = setTimeout(() => {
       setLoadingMessage("Good things take time... almost there!")
-    }, 2500) // Adjusted for 5 sec total duration
+    }, 1400)
 
     // Start curtain animation after loading completes
     const timer = setTimeout(() => {
@@ -65,8 +65,8 @@ export default function Home() {
       // Remove preloader completely after curtain animation
       setTimeout(() => {
         setIsLoading(false)
-      }, 1000) // Duration of curtain animation
-    }, 5000) // Total duration of 5 seconds
+      }, 700)
+    }, 2800)
 
     return () => {
       clearInterval(interval)
@@ -78,9 +78,9 @@ export default function Home() {
   // Prevent hydration mismatch by not rendering until mounted
   if (!isMounted) {
     return (
-      <div className={`${pacifico.variable} ${poppins.variable} min-h-screen bg-gradient-to-br from-indigo-900 via-purple-900 to-gray-900`}>
+      <div className={`${pacifico.variable} ${poppins.variable} min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950`}>
         <div className="fixed inset-0 flex items-center justify-center">
-          <div className="w-8 h-8 border-4 border-cyan-400 border-t-transparent rounded-full animate-spin"></div>
+          <div className="w-8 h-8 border-4 border-emerald-400 border-t-transparent rounded-full animate-spin"></div>
         </div>
       </div>
     )
@@ -96,17 +96,16 @@ export default function Home() {
         className="min-h-screen font-poppins"
       >
         <Header />
-        <div className="pt-[2px]"> {/* Added padding-top of 20px */}
+        <div className="pt-1 sm:pt-2">
           <Hero />
           <About />
-           <Solutions />
-            <Gallery />
-             <CaseStudies />
-          <Education />
-          
+          <Solutions />
+          <CaseStudies />
+          <Experience />
           <Skills />
           <Projects />
           <Gallery />
+          <Education />
           <Contact />
           <Footer />
         </div>
@@ -123,9 +122,9 @@ export default function Home() {
               transition={{ 
                 duration: 1, 
                 ease: [0.76, 0, 0.24, 1],
-                delay: 1 // Start curtain animation after 4 seconds (total 5s with 1s duration)
+                delay: 0.5
               }}
-              className="fixed inset-0 z-50 bg-gradient-to-br from-indigo-900 via-purple-900 to-gray-900"
+              className="fixed inset-0 z-50 bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950"
             />
             
             {/* Loading Content */}
